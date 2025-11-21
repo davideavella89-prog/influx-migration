@@ -1,0 +1,24 @@
+{
+  "influxdb_v1": {
+    "host": "localhost",
+    "port": 8086,
+    "database": "NOAA_water_database",
+    "ssl": false,
+    "verify_ssl": false,
+    "timeout": 30
+  },
+  "influxdb_v2": {
+    "url": "http://localhost:8087",
+    "token": "qBfYjp8i6Fu_XlGsQAmENCokbBbxK42idvDmpz86dgEJ8y785TbQIuVfVUiwuxUChIvAXKrk6egUe0Zswo8Plg==",
+    "org": "test",
+    "bucket": "test",
+    "timeout": 30000
+  },
+  "num_workers": 4,
+  "query_chunk_size": 5000,
+  "write_batch_size": 5000,
+  "batch_delay": 0.1,
+  "range_delay": 1,
+  "max_retries": 3,
+  "log_level": "INFO"
+}
